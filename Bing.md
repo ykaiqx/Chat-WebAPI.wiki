@@ -83,3 +83,5 @@ data: {"code": 200, "message": "success", "data": {"answer": "。", "urls": [], 
 
 data: {"code": 200, "message": "success", "data": {"answer": "您好，这是必应。", "urls": [{"title": "The New Bing - Learn More", "url": "https://www.bing.com/new"}], "done": true, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 ```
+## /bing/image
+### 请求
