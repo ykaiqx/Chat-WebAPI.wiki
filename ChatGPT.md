@@ -1,4 +1,4 @@
-## /chatgpt/ask
+## Ask
 ### 请求
 1. 网址: /chatgpt/ask
 2. 方式: GET/POST
@@ -32,7 +32,7 @@ token|String|用于连续对话
     }
 }
 ```
-## /chatgpt/ask_stream
+## Ask Stream
 ### 请求
 1. 网址: /chatgpt/ask_stream
 2. 方式: GET/POST
