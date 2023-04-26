@@ -1,4 +1,4 @@
-## /bard/ask
+## Ask
 ### 请求
 1. 网址: /bard/ask
 2. 方式: GET/POST
