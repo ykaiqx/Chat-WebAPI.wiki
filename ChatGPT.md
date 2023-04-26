@@ -32,9 +32,9 @@ token|String|用于连续对话
     }
 }
 ```
-## /chatgpt/ask
+## /chatgpt/ask_stream
 ### 请求
-1. 网址: /chatgpt/ask
+1. 网址: /chatgpt/ask_stream
 2. 方式: GET/POST
 3. 参数:
 
@@ -43,7 +43,7 @@ token|String|用于连续对话
 question|String|是|
 token|String|否|填则为连续对话,不填则为新对话,值可在响应中获取
 ### 响应
-1. 格式: JSON.
+1. 格式: 事件流.
 2. 参数:
 
 名称|类型|说明
