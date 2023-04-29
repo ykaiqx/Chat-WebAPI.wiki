@@ -19,6 +19,7 @@ code|Integer|
 message|String|
 data|Any|
 answer|String|
+suggests|List|
 urls|List|
 reset|Bool|下次对话是否被重置(code为500时也会被重置)
 token|String|用于连续对话
@@ -29,6 +30,9 @@ token|String|用于连续对话
     "message": "success",
     "data": {
         "answer": "您好，这是必应。",
+        "suggests": [
+            "必应是什么？"
+        ],
         "urls": [
             {
                 "title": "The New Bing - Learn More",
@@ -61,27 +65,28 @@ code|Integer|
 message|String|
 data|Any|
 answer|String|
+suggests|List|当done为true时,显示真实值
 urls|List|当done为true时,显示真实值
 done|Bool|部分传输是否完成
 reset|Bool|下次对话是否被重置(code为500时也会被重置),当done为true时,显示真实值
 token|String|用于连续对话
 3. 示例:
 ```
-data: {"code": 200, "message": "success", "data": {"answer": "您。", "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
+data: {"code": 200, "message": "success", "data": {"answer": "您。", "suggests": [], "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 
-data: {"code": 200, "message": "success", "data": {"answer": "好", "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
+data: {"code": 200, "message": "success", "data": {"answer": "好", "suggests": [], "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 
-data: {"code": 200, "message": "success", "data": {"answer": "，", "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
+data: {"code": 200, "message": "success", "data": {"answer": "，", "suggests": [], "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 
-data: {"code": 200, "message": "success", "data": {"answer": "这。", "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
+data: {"code": 200, "message": "success", "data": {"answer": "这。", "suggests": [], "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 
-data: {"code": 200, "message": "success", "data": {"answer": "是", "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
+data: {"code": 200, "message": "success", "data": {"answer": "是", "suggests": [], "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 
-data: {"code": 200, "message": "success", "data": {"answer": "必应", "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
+data: {"code": 200, "message": "success", "data": {"answer": "必应", "suggests": [], "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 
-data: {"code": 200, "message": "success", "data": {"answer": "。", "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
+data: {"code": 200, "message": "success", "data": {"answer": "。", "suggests": [], "urls": [], "done": false, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 
-data: {"code": 200, "message": "success", "data": {"answer": "您好，这是必应。", "urls": [{"title": "The New Bing - Learn More", "url": "https://www.bing.com/new"}], "done": true, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
+data: {"code": 200, "message": "success", "data": {"answer": "您好，这是必应。", "suggests": ["什么是必应？"], "urls": [{"title": "The New Bing - Learn More", "url": "https://www.bing.com/new"}], "done": true, "reset": false, "token": "7953d67b-eac2-457e-a2ee-fedc8ba53599"}}
 ```
 ## 图像生成
 ### 请求
