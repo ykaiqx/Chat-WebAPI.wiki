@@ -6,8 +6,9 @@
 
 名称|类型|必填|说明
 ---|---|---|---
-style|String|是|balanced代表平衡,creative代表创造,precise代表精确
 question|String|是|
+style|String|否|balanced代表平衡,creative代表创造,precise代表精确,默认为balanced
+prompt|String|否|仅支持英文,sydney代表Sydney,可自定义
 token|String|否|填则为连续对话,不填则为新对话,值可在响应中获取
 ### 响应
 1. 格式: JSON.
@@ -52,8 +53,9 @@ token|String|用于连续对话
 
 名称|类型|必填|说明
 ---|---|---|---
-style|String|是|balanced代表平衡,creative代表创造,precise代表精确
 question|String|是|
+style|String|否|balanced代表平衡,creative代表创造,precise代表精确,默认为balanced
+prompt|String|否|仅支持英文,sydney代表Sydney,可自定义
 token|String|否|填则为连续对话,不填则为新对话,值可在响应中获取
 ### 响应
 1. 格式: 事件流.
