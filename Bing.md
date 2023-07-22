@@ -18,7 +18,7 @@ token|String|否|填则为连续对话,不填则为新对话,值可在响应中�
 ---|---|---
 code|Integer|
 message|String|
-data|Any|
+data|Object|
 answer|String|
 suggests|List|
 urls|List|
@@ -58,14 +58,14 @@ style|String|否|balanced代表平衡,creative代表创造,precise代表精确,�
 prompt|String|否|仅支持英文,sydney代表Sydney,可自定义
 token|String|否|填则为连续对话,不填则为新对话,值可在响应中获取
 ### 响应
-1. 格式: 事件流.
+1. 格式: Event-Stream.
 2. 参数:
 
 名称|类型|说明
 ---|---|---
 code|Integer|
 message|String|
-data|Any|
+data|Object|
 answer|String|
 suggests|List|当done为true时,显示真实值
 urls|List|当done为true时,显示真实值
@@ -108,7 +108,7 @@ keyword|String|是|仅支持英文
 ---|---|---
 code|Integer|
 message|String|
-data|Any|
+data|List|
 3. 示例:
 ```json
 {
