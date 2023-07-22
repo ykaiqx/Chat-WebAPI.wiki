@@ -16,7 +16,7 @@ token|String|否|填则为连续对话,不填则为新对话,值可在响应中�
 ---|---|---
 code|Integer|
 message|String|
-data|Any|
+data|Object|
 answer|String|
 urls|List|
 images|List|
