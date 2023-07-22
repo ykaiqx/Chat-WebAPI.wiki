@@ -16,7 +16,7 @@ token|String|否|填则为连续对话,不填则为新对话,值可在响应中�
 ---|---|---
 code|Integer|
 message|String|
-data|Any|
+data|Object|
 answer|String|
 spend|Integer|
 token|String|用于连续对话
@@ -43,14 +43,14 @@ token|String|用于连续对话
 question|String|是|
 token|String|否|填则为连续对话,不填则为新对话,值可在响应中获取
 ### 响应
-1. 格式: 事件流.
+1. 格式: Event-Stream.
 2. 参数:
 
 名称|类型|说明
 ---|---|---
 code|Integer|
 message|String|
-data|Any|
+data|Object|
 answer|String|
 spend|Integer|当done为true时,显示真实值
 done|Bool|部分传输是否完成
