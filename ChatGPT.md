@@ -1,8 +1,9 @@
 ## Ask
 ### 请求
-1. 网址: /chatgpt/ask
-2. 方式: GET/POST
-3. 参数:
+1. 网址: /chatgpt/ask.
+2. 方式: GET/POST.
+3. 格式: JSON(当方式为POST时).
+4. 参数:
 
 名称|类型|必填|说明
 ---|---|---|---
@@ -34,9 +35,10 @@ token|String|用于连续对话
 ```
 ## Ask Stream
 ### 请求
-1. 网址: /chatgpt/ask_stream
-2. 方式: GET/POST
-3. 参数:
+1. 网址: /chatgpt/ask_stream.
+2. 方式: GET/POST.
+3. 格式: JSON(当方式为POST时).
+4. 参数:
 
 名称|类型|必填|说明
 ---|---|---|---
