@@ -1,8 +1,9 @@
 ## Ask
 ### 请求
-1. 网址: /bing/ask
-2. 方式: GET/POST
-3. 参数:
+1. 网址: /bing/ask.
+2. 方式: GET/POST.
+3. 格式: JSON(当方式为POST时).
+4. 参数:
 
 名称|类型|必填|说明
 ---|---|---|---
@@ -47,9 +48,10 @@ token|String|用于连续对话
 ```
 ## Ask Stream
 ### 请求
-1. 网址: /bing/ask_stream
-2. 方式: GET/POST
-3. 参数:
+1. 网址: /bing/ask_stream.
+2. 方式: GET/POST.
+3. 格式: JSON(当方式为POST时).
+4. 参数:
 
 名称|类型|必填|说明
 ---|---|---|---
@@ -93,9 +95,10 @@ data: {"code": 200, "message": "success", "data": {"answer": "您好，这是必
 ## 图像生成
 ### 请求
 ### 请求
-1. 网址: /bing/ask_stream
-2. 方式: GET/POST
-3. 参数:
+1. 网址: /bing/image.
+2. 方式: GET/POST.
+3. 格式: JSON(当方式为POST时).
+4. 参数:
 
 名称|类型|必填|说明
 ---|---|---|---
