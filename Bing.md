@@ -102,7 +102,7 @@ data: {"code": 200, "message": "success", "data": {"answer": "您好，这是必
 
 名称|类型|必填|说明
 ---|---|---|---
-keyword|String|是|仅支持英文
+keyword|String|是|
 ### 响应
 1. 格式: JSON.
 2. 参数:
