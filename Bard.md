@@ -7,7 +7,7 @@
 
 名称|类型|必填|说明
 ---|---|---|---
-question|String|是|仅支持英文
+question|String|是|
 token|String|否|填则为连续对话,不填则为新对话,值可在响应中获取
 ### 响应
 1. 格式: JSON.
